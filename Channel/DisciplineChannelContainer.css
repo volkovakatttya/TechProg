@@ -1,0 +1,121 @@
+.discipline-channel {
+    width: 100%;
+    height: 100vh;
+    background: #f5f7fa;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.channel-container {
+    display: flex;
+    height: 100%;
+    position: relative;
+    background: white;
+    border: 1px solid #e1e5e9;
+}
+
+.chat-panel,
+.files-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: white;
+}
+
+.chat-panel.closed,
+.files-panel.closed {
+    display: none;
+}
+
+.resize-handle {
+    width: 8px;
+    height: 100%;
+    background: transparent;
+    cursor: col-resize;
+    position: absolute;
+    left: calc(var(--chat-width, 60%) - 4px);
+    z-index: 20;
+}
+
+.resize-handle::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 2px;
+    height: 100%;
+    background: #e1e5e9;
+}
+
+.poll-info-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.poll-info-content {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.close-poll-info-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    font-size: 18px;
+}
+
+.close-poll-info-btn:hover {
+    background: #e9ecef;
+}
+
+.poll-info-content h4 {
+    margin: 0 0 12px 0;
+    color: #2c3e50;
+}
+
+.poll-info-content p {
+    margin: 0;
+    color: #495057;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .channel-container {
+        flex-direction: column;
+    }
+
+    .resize-handle {
+        width: 100%;
+        height: 8px;
+        cursor: row-resize;
+        left: 0;
+        top: calc(50% - 4px);
+    }
+
+    .resize-handle::before {
+        top: 3px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+    }
+}

@@ -1,0 +1,124 @@
+.chat-panel,
+.files-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: white;
+}
+
+.chat-panel.closed,
+.files-panel.closed {
+    display: none;
+}
+
+.panel-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e1e5e9;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.panel-header .toggle-btn {
+    width: auto;
+    flex: 1;
+}
+
+.panel-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 12px;
+}
+
+.back-button {
+    font-size: 19px;
+    font-weight: 600;
+    color: #6c757d;
+    width: 24px;
+    height: 24px;
+}
+
+.toggle-btn:hover {
+    background: #e9ecef;
+}
+
+.messages-container {
+    flex: 1;
+    padding: 20px;
+    padding-right: calc(20px + 8px);
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: #f8f9fa;
+}
+
+.message-input-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-top: 1px solid #e1e5e9;
+    background: white;
+}
+
+.message-highlight {
+    animation: highlightMessage 2s ease;
+    border-radius: 8px;
+}
+
+.messages-container:hover {
+    overflow-y: auto;
+    /* показываем при наведении */
+    padding-right: 20px;
+    scrollbar-gutter: stable
+}
+
+/* Стилизация  скроллбара */
+.messages-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.messages-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.messages-container::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.messages-container:hover::-webkit-scrollbar-thumb {
+    opacity: 1;
+}
+
+
+@keyframes highlightMessage {
+    0% {
+        background: rgba(255, 235, 59, 0.5);
+        transform: scale(1.02);
+    }
+
+    100% {
+        background: transparent;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .messages-container {
+        padding: 16px;
+    }
+
+    .message-input-container {
+        padding: 16px;
+    }
+}

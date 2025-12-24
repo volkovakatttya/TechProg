@@ -1,0 +1,334 @@
+.input-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.attached-files-preview {
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px 12px 0 0;
+    padding: 12px 16px;
+    margin-bottom: -1px;
+}
+
+.attached-files-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.files-label {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.file-preview {
+    background: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #e1e5e9;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.file-name {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.remove-file-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 2px;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.remove-file-btn:hover {
+    color: #dc3545;
+}
+
+.custom-textarea {
+    position: relative;
+    flex: 1;
+}
+
+.custom-textarea textarea {
+    width: calc(100% - 140px);
+    padding: 12px 16px;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    font-size: 14px;
+    resize: none;
+    min-height: 44px;
+    max-height: 132px;
+    overflow-y: auto;
+    line-height: 1.4;
+    transition: height 0.2s ease;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.custom-textarea textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.attached-files-preview+.custom-textarea textarea {
+    border-radius: 0 0 12px 12px;
+}
+
+.custom-textarea textarea::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+.custom-textarea textarea::-webkit-scrollbar-thumb {
+    background: transparent;
+}
+
+.custom-textarea textarea::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.textarea-actions {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    gap: 4px;
+}
+
+.emoji-btn,
+.attachment-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: #f8f9fa;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.emoji-btn:hover,
+.attachment-btn:hover {
+    background: #e9ecef;
+    transform: scale(1.1);
+}
+
+.send-btn {
+    background: #007bff;
+    border: none;
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.send-btn:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+.send-btn:active {
+    transform: scale(0.95);
+}
+
+.emoji-picker {
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 30;
+}
+
+.emoji-item {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.emoji-item:hover {
+    background: #f8f9fa;
+}
+
+.attachment-menu {
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    background: white;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 30;
+    min-width: 180px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    padding: 12px 16px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    color: #2c3e50;
+}
+
+.menu-item:hover {
+    background: #f8f9fa;
+}
+
+.menu-icon {
+    font-size: 18px;
+    width: 24px;
+    text-align: center;
+}
+
+.reply-preview-input {
+    background: #f8f9fa;
+    border: 1px solid #e1e5e9;
+    border-radius: 12px 12px 0 0;
+    padding: 12px 16px;
+    margin-bottom: -1px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    width: calc(100% - 140px);
+}
+
+.reply-preview-content {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    min-width: 0;
+}
+
+.reply-line-preview {
+    width: 3px;
+    background: #007bff;
+    border-radius: 2px;
+    flex-shrink: 0;
+    height: 100%;
+}
+
+.reply-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.reply-sender-preview {
+    font-size: 12px;
+    font-weight: 600;
+    color: #007bff;
+}
+
+.reply-text-preview {
+    font-size: 13px;
+    color: #6c757d;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cancel-reply-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 4px;
+    font-size: 18px;
+    line-height: 1;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.cancel-reply-btn:hover {
+    background: #e9ecef;
+    color: #dc3545;
+}
+
+.edit-preview-input {
+    background: #e3f2fd;
+    border: 1px solid #bbdefb;
+    border-radius: 12px 12px 0 0;
+    padding: 12px 16px;
+    margin-bottom: -1px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: calc(100% - 140px);
+    gap: 12px;
+}
+
+.edit-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1976d2;
+}
+
+.cancel-edit-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 4px;
+    font-size: 18px;
+    line-height: 1;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.cancel-edit-btn:hover {
+    background: #bbdefb;
+    color: #dc3545;
+}
+
+.reply-preview-input+.custom-textarea textarea,
+.edit-preview-input+.custom-textarea textarea {
+    border-radius: 0 0 12px 12px;
+}
+
+.attached-files-preview+.custom-textarea textarea {
+    border-radius: 0 0 12px 12px;
+}
